@@ -36,7 +36,6 @@ int main()
     printf("Candidate A: %d votes\n", a);
     printf("Candidate B: %d votes\n", b);
     printf("Candidate C: %d votes\n", c);
-    printf("------------------------\n");
 
 
     if (a > b && a > c) {
@@ -53,4 +52,5 @@ int main()
     }
 
     return 0; 
+
 }
